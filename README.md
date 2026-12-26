@@ -1,6 +1,8 @@
 
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/mertomerezer/mertomerezer/main/assets/doom-pixel.gif" alt="Rotating pixel art Doctor Doom mask" width="256" />
+
 # Hey, I'm Mert Ömer 👋
 
 <a href="https://git.io/typing-svg">
