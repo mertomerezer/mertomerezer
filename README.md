@@ -80,9 +80,9 @@ A collaborative Java project developed with classmates as part of a data structu
 
 <div align="center">
 
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=mertomerezer&show_icons=true&hide_border=true&bg_color=0A1910&title_color=72F1A4&icon_color=72F1A4&text_color=C8E6D2" alt="GitHub Stats" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=mertomerezer&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0A1910&amp;title_color=72F1A4&amp;icon_color=72F1A4&amp;text_color=C8E6D2&amp;card_width=467&amp;line_height=20" alt="GitHub Stats" />
 
-<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mertomerezer&layout=compact&hide_border=true&bg_color=0A1910&title_color=72F1A4&text_color=C8E6D2" alt="Top Languages" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mertomerezer&amp;layout=normal&amp;langs_count=2&amp;card_width=467&amp;hide_border=true&amp;bg_color=0A1910&amp;title_color=72F1A4&amp;text_color=C8E6D2" alt="Top Languages" />
 
 </div>
 
